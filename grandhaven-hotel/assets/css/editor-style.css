@@ -1,0 +1,13 @@
+/**
+ * Gutenberg Block Editor Styles
+ */
+body {
+	background-color: #F8F5F0;
+	color: #1E1D1B;
+	font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+h1, h2, h3, h4 {
+	font-family: "Cormorant Garamond", Georgia, serif;
+	font-weight: 500;
+}

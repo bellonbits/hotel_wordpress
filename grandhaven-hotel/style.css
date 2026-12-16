@@ -1,0 +1,17 @@
+/*
+Theme Name: Grandhaven Hotel
+Theme URI: https://example.com/grandhaven-hotel
+Author: Grandhaven Digital Studio
+Author URI: https://example.com
+Description: A bespoke, production-ready luxury boutique hotel WordPress theme featuring editorial typography, asymmetric layouts, custom post types for rooms, experiences, dining, special offers, events, and testimonials, plus a secure booking enquiry system and full WordPress Customizer support.
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 6.7
+Requires PHP: 8.2
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: grandhaven-hotel
+Tags: hospitality, hotel, luxury, custom-logo, custom-menu, featured-images, block-patterns, full-width-template, translation-ready
+*/
+
+/* Design tokens and base styles are loaded via assets/css/main.css */
