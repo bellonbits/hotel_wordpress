@@ -11,7 +11,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'GRANDHAVEN_VERSION', '1.0.0' );
+define( 'GRANDHAVEN_VERSION', '1.1.0' );
 define( 'GRANDHAVEN_DIR', get_template_directory() );
 define( 'GRANDHAVEN_URI', get_template_directory_uri() );
 
